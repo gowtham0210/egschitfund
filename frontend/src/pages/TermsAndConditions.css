@@ -1,0 +1,78 @@
+/* src/pages/TermsAndConditions.css */
+
+.terms-container {
+  min-height: 100vh;
+  background: #f4f6f9;
+  padding: 40px 16px;
+  display: flex;
+  justify-content: center;
+  margin-top: 80px
+}
+
+.terms-card {
+  max-width: 900px;
+  width: 100%;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 40px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+.terms-title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 24px;
+  text-align: center;
+  color: #1f2937;
+}
+
+.terms-subtitle {
+  font-size: 22px;
+  margin: 32px 0 16px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.terms-text {
+  font-size: 15px;
+  line-height: 1.8;
+  color: #374151;
+  margin-bottom: 16px;
+}
+
+.terms-warning {
+  font-size: 15px;
+  font-weight: 600;
+  color: #991b1b;
+  background: #fee2e2;
+  padding: 16px;
+  border-radius: 8px;
+  margin: 24px 0;
+}
+
+.terms-list {
+  list-style: decimal;
+  padding-left: 20px;
+}
+
+.terms-list li {
+  font-size: 15px;
+  line-height: 1.8;
+  color: #374151;
+  margin-bottom: 12px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .terms-card {
+    padding: 24px;
+  }
+
+  .terms-title {
+    font-size: 26px;
+  }
+
+  .terms-subtitle {
+    font-size: 20px;
+  }
+}

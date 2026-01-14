@@ -1,0 +1,61 @@
+.refund-container {
+  background-color: #f5f7fb;
+  padding: 40px 16px;
+  min-height: 100vh;
+  margin-top: 100px;
+}
+
+.refund-wrapper {
+  max-width: 900px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.08);
+}
+
+.refund-title {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 30px;
+  color: #1e293b;
+}
+
+.refund-section {
+  margin-bottom: 24px;
+}
+
+.refund-section p {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #334155;
+}
+
+.refund-list {
+  list-style-type: disc;
+  padding-left: 20px;
+}
+
+.refund-list li {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #334155;
+  margin-bottom: 14px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .refund-wrapper {
+    padding: 24px;
+  }
+
+  .refund-title {
+    font-size: 26px;
+  }
+
+  .refund-section p,
+  .refund-list li {
+    font-size: 14px;
+  }
+}
